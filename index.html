@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charst="UTF-8">
+<meta name="viewport" content=device-width, intial scale="1">
+<title>X-Men</title>
+<style>
+:root {
+    --blue: #0021b3;
+    --gold: #f2b705;
+    --violet: #300b2c;
+    --light: #f4f4f4;
+}
+*{box-sizing: border-box; }
+html { scroll-behavior:smooth;}
+body {
+      margin:0;
+      font-family:Arial,sans-serif;
+      background-color: var(--violet);
+      color: var(--light);
+      line-height: 1.6;
+    }
+    h1, h2 {
+      font-family: Impact, "Arial Black", sans-serif;
+      letter-spacing: 1px;
+    }
+
+    a { color: var(--gold); }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 15px 30px;
+      background-color: var(--blue);
+      border-bottom: 4px solid var(--gold);
+    }
+    .logo { margin: 0; color: rgb(221, 240, 6); font-size: 2rem; }
+    nav ul{
+      display:flex;
+      gap:20px;
+      list-style:none;
+      margin:0;
+      padding:0;
+    }
+    nav a{
+    color: #0021b3;
+    text-decoration:none;
+    font-weight:bold;
+    }
+    nav a :hover{color: #f2b705;}
+    section{
+    max-width:1100px;
+    margin:0 auto;
+    padding:60px 20px;
+    scroll-margin-top:80px;
+    }
+   .section-title{
+    text-align:center;
+    color:var(--gold);
+    font-size:2.5rem;
+    margin-top:0;
+   }
+   .hero{
+    text-align:center;
+    padding:80 20px;
+    background:linear-gradient(135deg,var(--blue), var(--violet));
+    border:3px solid var(--gold);
+    border-radius:6px;
+   }
+   .hero h1{font-size:3rem; margin-top:0;}
+   .button{
+    display:inline-block;
+    padding:12px 28px;
+    background-color:var(--gold);
+    color:var(--violet);
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:6px;
+   }
+   .button:hover{background-color: white;}
+   .intro{margin-top:40px;}
+   .card-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+   }
+   .card{
+    background-color:#16224a;
+    border:3px solid var(--gold);
+    border-radius:10px;
+    padding:20px;
+    transition:transform 0.2s;
+   }
+   .card:hover {transform:translate(-6px);}
+   .card h3{
+    font-family:impact , "Arial Black" , sans-serif;
+    margin:10px 0;
+    font-size:1.5rem;
+   }
+   .photo {
+  width:100%;
+  height:260px;
+  object-fit:cover;
+  object-position:top;
+  display:block;
+  background-color:#555;
+  border-radius:6px;}
+    .Cyclops {border-color:#d4281f; }
+    .Cyclops.photo {background-color:#d4281f;}
+    .Ice-man{border-color:#2f6fdb; }
+    .Ice-man.photo {background-color:#2f6fdb;}
+    .Jean-gray{border-color: #9aa5b1; }
+    .Jean-gray.photo {background-color:#6b7a8c;}
+    .Mystique{border-color:#a33f92; }
+    .Mystique.photo {background-color:#a33f92;}
+    .Proffesor-X{border-color: #888; }
+    .Proffesor-X.photo {background-color: #333;}
+    .Magneto{border-color: #7a3db8; }
+    .Magneto.photo {background-color: #7a3db8;}
+    table {width: 100%; border-collapse: collapse;}
+    th,td{
+    padding:14px;
+    text-align: left;
+    border-bottom:1px solid #2a3a70;
+    }
+    th{
+    background-color:var(--blue); color: white;
+    }
+    tr:hover td{
+    background-color: #0021b3;
+    }
+    .about-text{
+      max-width:700px;
+      margin:0 auto;
+    }
+    footer{
+    text-align:center;
+    padding:20px;
+    background-color: #070d20;
+    border-top: 2px solid var(--gold);
+    font-size:0.9rem;
+    }
+    @media (max-width:900px) {
+      .card-grid {grid-template-columns:repeat(2, 1fr);}
+    }
+    @media (max-width:600px) {
+      .card-grid{grid-template-columns:1fr;}
+      header {justify-content:center; text-align:center;}
+      .hero h1 {font-size: 2rem;}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2 class="logo">X-Men</h2>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#charactars">Characters</a></li>
+        <li><a href="#movies">Movies</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="home">
+      <div class="hero">
+        <h1>Meet The X-Men</h1>
+        <p>This site was made specially to my favourite team in fiction</p>
+        <a class="button" href="#charactars">Discover Who they are</a>
+      </div>
+      <div class="intro">
+        <h2>Who are the X-men?</h2>
+        <p>
+          The X-men are a team of superheros from Marvel comics.
+          In the movies, they first came together in <strong>2000</strong>
+          To stop a very powerful creature called Apocolypse
+        </p>
+        <p>Here is what you can find on this site:</p>
+        <ul>
+          <li>Profiles of the main<em>heroes</em></li>
+          <li>A list of the movies in order</li>
+          <li>Information about this project</li>
+        </ul>
+      </div>
+    </section>
+    <section id="Characters">
+      <h2 class="section-title">The Heroes</h2>
+      <div class="card-grid">
+        <article class="card Cyclops">
+          <img class="photo" src="D:\X-Men Project\Images\images (1).jfif" alt="Cyclops">
+          <article class="card Cyclops">
+          <img class="photo" src="D:\X-Men Project\Images\images.jfif" alt="Cyclops">
+          <h3>Cyclops</h3>
+          <p><strong>Real name:</strong>Scott Summers</p>
+          <p><strong>Power:</strong>Laser Beam</p>
+          <p>The tactical field leader of the team who fires concussive optic blasts from his eyes.</p>
+          </article>
+          <aricle class="card Ice Man">
+            <img class="photo" src="D:\X-Men Project\Images\Red_shirt_bobby.webp" alt="Ice Man">
+            <h3>Ice Man</h3>
+            <p><strong>Real name:</strong>Robert Louis</p>
+            <p><strong>Power:</strong>Controlling ice and freezing enemies</p>
+            <p>A founding member capable of generating sub-zero temperatures and turning his body into solid ice.</p>
+          </aricle>
+          <article class="Jean gray">
+            <img class="photo" src="D:\X-Men Project\Images\images (3).jfif" alt="Jean gray">
+            <h3>Jean gray</h3>
+            <p><strong>Real name:</strong>Jean gray</p>
+            <p><strong>Power:</strong>Telepathy and Telekenisis</p>
+            <p>An immensely powerful telepath and telekinetic who becomes the cosmic host for the Phoenix Force.</p>
+          </article>
+          <article class="Proffesor X">
+            <img class="photo" src="D:\X-Men Project\Images\images (4).jfif" alt="Proffesor X">
+            <h3>Proffesor X</h3>
+            <p><strong>Real name:</strong>Charles Xavier</p>
+            <p><strong>Power:</strong>Genies and Powerful telepathy</p>
+            <p>The founder of the X-Men and a powerful telepath who dreams of peaceful coexistence between humans and mutants.</p>
+          </article>
+          <article class="card Magneto">
+            <img class="photo" src="D:\X-Men Project\Images\images (5).jfif" alt="Magneto">
+            <h3>Magneto</h3>
+            <p><strong>Real name:</strong>Max Eisenhardt</p>
+            <p><strong>Power:</strong>Controlling all metals</p>
+            <p>A Holocaust survivor and master of magnetism who started as the X-Men's greatest ideological rival.</p>
+          </article>
+         <article class="card Mystique">
+            <img class="photo" src="D:\X-Men Project\Images\images (6).jfif" alt="Mystique">
+            <h3>Mystique</h3>
+            <p><strong>Real name:</strong>Raven Darkhölme</p>
+            <p><strong>Power:</strong>Shapshifting</p>
+            <p>A blue-skinned, yellow-eyed shapeshifter and master espionage agent who can mimic anyone's appearance and voice.</p>
+          </article>
+
+
+        </article>
+      </div>
+    </section>
+    <section id="movies">
+      <h2 class="section-title">X-Men Movies</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Title
+            </th>
+            <th>Year</th>
+            <th>Summary</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>X-Men</td>
+            <td>2000</td>
+            <td>Professor Xavier's X-Men must protect a young runaway mutant named Rogue from Magneto, who plans to use a machine to forcibly mutate world leaders.</td>
+          </tr>
+          <tr>
+            <td>X2: X-Men United</td>
+            <td>2003</td>
+            <td>The X-Men form an uneasy alliance with Magneto to stop William Stryker, a military scientist brainwashing Professor X to kill every mutant on Earth.</td>
+          </tr>
+          <tr>
+            <td>X-Men: The Last Stand</td>
+            <td>2006</td>
+            <td>A pharmaceutical "cure" for the mutant gene sparks a war between Magneto's Brotherhood and the X-Men, complicated by Jean Grey's return as the destructive Phoenix.</td>
+          </tr>
+          <tr>
+            <td>
+              X-Men Origins: Wolverine
+            </td>
+            <td>2009</td>
+            <td>A prequel exploring Logan's violent past, the bonding of unbreakable adamantium to his skeleton, and his bitter rivalry with his half-brother Victor Creed.</td>
+          </tr>
+          <tr>
+            <td>
+            X-Men: First Class
+            </td>
+            <td>2011</td>
+            <td>Set in 1962, a young Charles Xavier and Erik Lehnsherr recruit the first class of mutants to stop Sebastian Shaw from triggering the Cuban Missile Crisis.</td>
+          </tr>
+          <tr>
+            <td>
+              X-Men: Days of Future Past
+            </td>
+            <td>
+              2014
+            </td>
+            <td>
+              Wolverine's consciousness is sent back to 1973 to unite the younger versions of Xavier and Magneto and prevent Mystique from triggering an apocalyptic future ruled by Sentinel robots.
+            </td>
+          </tr>
+         <tr>
+          <td>
+            X-Men: Apocalypse
+          </td>
+          <td>2016</td>
+          <td>
+            n 1983, the ancient first mutant En Sabah Nur awakens and recruits four Horsemen to cleanse the Earth, forcing a young team of X-Men to stop him.
+          </td>
+         </tr>
+        </tbody>
+      </table>
+    </section>
+    <section id="about">
+      <h2 class="section-title">About This Site</h2>
+      <div class="about-text">
+        <h3>Why i made it</h3>
+        <p>
+           I built this site to learn HTML and CSS by creating something about a
+          story I enjoy.
+        </p>
+        <h3>What i learned</h3>
+        <ul>
+          <li>How to structure a page with HTML</li>
+          <li>How to style using CSS</li>
+          <li>How to build a whole site
+          </li>
+        </ul>
+        <h3>Credits</h3>
+        <p>
+          Learn more at the 
+          <a href=" I built this site to learn HTML and CSS by creating something about a
+          story I enjoy."></a>
+          X-Men is a trademark of Marvel
+        </p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>
+      This project is unaffiliated with movie/series production/producer and it's just a fan based project.
+  </footer>
+</body>
+</html>
